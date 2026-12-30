@@ -1,0 +1,23 @@
+{
+  "name": "allyk-diagnostics",
+  "version": "1.2.0",
+  "description": "ALLYK Diagnostics by MAYAYAI: turn your business idea and reported customer needs into a focused next customer check, save it to your ALLYK task, and continue on allyk.app.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "allyk-diagnostics": {
+      "httpUrl": "https://allyk.app/connect/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "allyk-gemini",
+        "redirectUri": "http://localhost:41189/oauth/callback",
+        "scopes": ["diagnostics:read", "diagnostics:write"]
+      },
+      "includeTools": [
+        "allyk_diagnostics_preview",
+        "allyk_diagnostics_targets",
+        "allyk_diagnostics_save",
+        "allyk_diagnostics_history"
+      ]
+    }
+  }
+}
